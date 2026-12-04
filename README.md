@@ -67,7 +67,7 @@ Scripts and helpers for sc-im spreadsheet workflows.
 
 ## openscad
 
-Scripts and helpers for OpenSCAD modeling workflows.
+Scripts and helpers for OpenSCAD modeling workflows. See [the tube-desk example guide](openscad/ejemplo-escritorio-tubos.md) for a suggested project layout.
 
 ## vm
 
