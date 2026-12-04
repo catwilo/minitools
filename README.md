@@ -61,6 +61,14 @@ Small standalone scripts organized by category. No installer needed — copy or 
 | `setup-audio-bluetooth-debian.sh` | Idempotent install and enable of PipeWire audio + BlueZ Bluetooth on Debian |
 | `win-node-bootstrap.ps1` | One-time bootstrap: OpenSSH Server + Tailscale on a new Windows host node |
 
+## sc-im
+
+Scripts and helpers for sc-im spreadsheet workflows.
+
+## openscad
+
+Scripts and helpers for OpenSCAD modeling workflows.
+
 ## vm
 
 | Script | Description |
